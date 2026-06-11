@@ -1,0 +1,5 @@
+services:
+  roya-site:
+    build: .
+    ports:
+      - "3003:80"
